@@ -7,12 +7,12 @@ class Solution:
                     after[u].append(v)
             need = list(map(len, before))  # need[v]: how many v still waits for
             ready = [v for v, count in enumerate(need) if not count]
-            for u in ready:  # the list grows while we walk it
+            for u in ready:
                 for v in after[u]:
                     need[v] -= 1
                     if not need[v]:
                         ready.append(v)
-            return ready if len(ready) == len(before) else []  # a cycle leaves somebody waiting
+            return ready if len(ready) == len(before) else []
 
         group = [g if g >= 0 else m + i for i, g in enumerate(group)]  # an item without a group is its own group
         before_groups = [[] for _ in range(m + n)]  # the groups that must come before each group
