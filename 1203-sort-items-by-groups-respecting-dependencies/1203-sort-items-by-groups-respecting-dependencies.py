@@ -14,8 +14,8 @@ class Solution:
                         ready.append(v)
             return ready if len(ready) == len(before) else []
 
-        group = [g if g >= 0 else m + i for i, g in enumerate(group)]  # an item without a group is its own group
-        before_groups = [[] for _ in range(m + n)]  # the groups that must come before each group
+        group = [g if g >= 0 else m + i for i, g in enumerate(group)]
+        before_groups = [[] for _ in range(m + n)]
         for i, g in enumerate(group):
             before_groups[g] += [group[j] for j in beforeItems[i] if group[j] != g]
 
