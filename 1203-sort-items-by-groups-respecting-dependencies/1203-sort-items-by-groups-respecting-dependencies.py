@@ -1,11 +1,11 @@
 class Solution:
     def sortItems(self, n: int, m: int, group: list[int], beforeItems: list[list[int]]) -> list[int]:
-        def toposort(before):  # before[v]: everything that must come before v
-            after = [[] for _ in before]  # after[u]: everything that waits for u
+        def toposort(before):
+            after = [[] for _ in before]
             for v, earlier in enumerate(before):
                 for u in earlier:
                     after[u].append(v)
-            need = list(map(len, before))  # need[v]: how many v still waits for
+            need = list(map(len, before))
             ready = [v for v, count in enumerate(need) if not count]
             for u in ready:
                 for v in after[u]:
