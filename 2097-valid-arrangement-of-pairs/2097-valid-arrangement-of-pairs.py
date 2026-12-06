@@ -5,8 +5,8 @@ class Solution:
 
         for start, end in pairs:
             graph[start].append(end)
-            inOutDeg[start] += 1  # out-degree
-            inOutDeg[end] -= 1    # in-degree
+            inOutDeg[start] += 1
+            inOutDeg[end] -= 1
 
         startNode = pairs[0][0] 
         for node in inOutDeg:
