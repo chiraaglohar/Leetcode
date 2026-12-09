@@ -6,7 +6,6 @@ class Solution:
         fits = place.copy() 
         for old, new in mappings:
             fits[new] |= place[old]
-
         state, last = 0, 1 << len(sub) - 1
         for ch in s:
             state = (state << 1 | 1) & fits[ch]
