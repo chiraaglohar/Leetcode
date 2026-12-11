@@ -10,7 +10,6 @@ class Solution:
             if k < n and t[j] == s[k]:
                 k += 1
                 pre[k] = j + 1
-
         suf[n] = m
         k = n
         for j in range(m - 1, -1, -1):
