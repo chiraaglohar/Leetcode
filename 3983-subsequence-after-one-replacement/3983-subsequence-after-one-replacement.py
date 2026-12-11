@@ -3,7 +3,6 @@ class Solution:
         n, m = len(s), len(t)
         pre = [m + 1] * (n + 1)
         suf = [-1] * (n + 1)
-
         pre[0] = 0
         k = 0
         for j in range(m):
