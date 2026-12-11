@@ -17,5 +17,4 @@ class Solution:
             if k > 0 and t[j] == s[k - 1]:
                 k -= 1
                 suf[k] = j
-
         return any(pre[p] < suf[p + 1] for p in range(n))
