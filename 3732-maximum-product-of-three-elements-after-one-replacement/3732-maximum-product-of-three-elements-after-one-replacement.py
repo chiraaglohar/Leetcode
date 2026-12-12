@@ -3,5 +3,3 @@ class Solution:
     # take the largest two absolute values in `nums`
     a, b = nlargest(2, map(abs, nums))
     return a * b * 10**5
-
-    #DEG
