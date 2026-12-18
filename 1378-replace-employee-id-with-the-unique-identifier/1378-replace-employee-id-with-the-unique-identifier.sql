@@ -1,4 +1,4 @@
-SELECT euni.unique_id, e.name 
-FROM Employees e  
-LEFT JOIN EmployeeUNI euni  
-ON e.id = euni.id;
+select unique_id, name
+from employees e
+left join employeeuni u
+on e.id = u.id
