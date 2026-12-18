@@ -15,5 +15,4 @@ class Solution:
                 candidate = base + P[r] * (C[r] - C[l])
                 if candidate < dp[r]:
                     dp[r] = candidate
-
         return dp[n]
