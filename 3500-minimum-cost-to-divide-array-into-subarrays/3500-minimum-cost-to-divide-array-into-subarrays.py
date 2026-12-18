@@ -5,7 +5,6 @@ class Solution:
         n = len(nums)
         P = [0] * (n + 1)
         C = [0] * (n + 1)
-
         for i in range(n):
             P[i + 1] = P[i] + nums[i]
             C[i + 1] = C[i] + cost[i]
