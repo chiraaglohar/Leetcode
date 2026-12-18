@@ -8,7 +8,6 @@ class Solution:
         for i in range(n):
             P[i + 1] = P[i] + nums[i]
             C[i + 1] = C[i] + cost[i]
-
         dp = [0] + [float("inf")] * n
 
         for l in range(n):
