@@ -7,5 +7,4 @@ class Solution:
             i += len(word)
             if i == len(s):
                 return True
-
         return False
