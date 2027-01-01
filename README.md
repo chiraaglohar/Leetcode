@@ -367,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Chiraglohar9/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Chiraglohar9/Leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/Chiraglohar9/Leetcode/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/Chiraglohar9/Leetcode/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/Chiraglohar9/Leetcode/tree/master/1201-ugly-number-iii) |
 | [3934-smallest-unique-subarray](https://github.com/Chiraglohar9/Leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Divide and Conquer
@@ -660,4 +661,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Chiraglohar9/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Chiraglohar9/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
